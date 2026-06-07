@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "364518754660",
+    "project_id": "lingojoy-7e1e1",
+    "storage_bucket": "lingojoy-7e1e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364518754660:android:4aebfcacfdd583f43ed271",
+        "android_client_info": {
+          "package_name": "com.example.app_fl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMg1UEoPGCl0RHAgnqoeLeQWS16ObJjW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
